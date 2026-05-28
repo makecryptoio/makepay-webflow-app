@@ -1,0 +1,29 @@
+{
+  "name": "@makepay/webflow-app",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Webflow App source for MakePay payment links and checkout embeds.",
+  "license": "MIT",
+  "homepage": "https://github.com/makecryptoio/makepay-webflow-app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/makecryptoio/makepay-webflow-app.git"
+  },
+  "scripts": {
+    "dev": "node src/server/app.js",
+    "start": "node src/server/app.js",
+    "test": "node --test",
+    "validate": "node scripts/validate.mjs && node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "webflow",
+    "webflow-app",
+    "designer-extension",
+    "makepay",
+    "payments"
+  ]
+}
+

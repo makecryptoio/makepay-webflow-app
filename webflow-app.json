@@ -1,0 +1,19 @@
+{
+  "name": "MakePay for Webflow",
+  "type": "designer_extension",
+  "summary": "Create MakePay hosted checkout buttons and payment-link embeds for Webflow sites.",
+  "extension": {
+    "entry": "src/designer/index.html",
+    "recommendedWidth": 360,
+    "recommendedHeight": 620
+  },
+  "backend": {
+    "entry": "src/server/app.js",
+    "requiredEnvironment": [
+      "MAKEPAY_KEY_ID",
+      "MAKEPAY_KEY_SECRET",
+      "MAKEPAY_WEBHOOK_SECRET"
+    ]
+  }
+}
+

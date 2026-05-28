@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MakePay for Webflow</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="panel">
+      <header>
+        <h1>MakePay</h1>
+        <p>Create a hosted checkout link and paste the embed into a Webflow Embed element.</p>
+      </header>
+
+      <label>
+        Backend URL
+        <input data-backend-url name="backendUrl" value="http://localhost:8787" autocomplete="off">
+      </label>
+
+      <form data-payment-form>
+        <label>
+          Title
+          <input name="title" value="Webflow order" required>
+        </label>
+        <label>
+          Amount
+          <input name="amount" value="29.00" inputmode="decimal" required>
+        </label>
+        <label>
+          Currency
+          <input name="currency" value="USD" maxlength="8" required>
+        </label>
+        <label>
+          Return URL
+          <input name="returnUrl" placeholder="https://example.com/thanks">
+        </label>
+        <label>
+          Failure URL
+          <input name="failureUrl" placeholder="https://example.com/payment-failed">
+        </label>
+        <label>
+          Button label
+          <input name="buttonLabel" value="Pay with MakePay">
+        </label>
+        <label>
+          Style
+          <select name="buttonStyle">
+            <option value="primary">Primary</option>
+            <option value="dark">Dark</option>
+          </select>
+        </label>
+
+        <button type="submit">Create link</button>
+      </form>
+
+      <label>
+        Embed
+        <textarea data-embed-output rows="7" readonly></textarea>
+      </label>
+      <button data-copy disabled>Copy embed</button>
+      <p data-result data-tone="neutral"></p>
+    </main>
+
+    <script src="./embed.js"></script>
+    <script src="./main.js"></script>
+  </body>
+</html>
+
